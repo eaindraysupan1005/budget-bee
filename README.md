@@ -55,12 +55,6 @@
 
 - Download financial data as JSON files for offline access.
 
-## URL to HOME PAGE
-
-- https://finance-app-87242397968.us-central1.run.app
-
-
-
 ## **Technology Stack**
 
 ### **Frontend**

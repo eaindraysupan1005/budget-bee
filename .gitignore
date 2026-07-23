@@ -1,2 +1,11 @@
-targetfinance/data/test.mv.db
-"finance/data/test.mv.db" 
+# Ignore all environment variables files anywhere in the project
+.env
+.env.*
+
+# Ignore all H2 database files anywhere in the project
+*.mv.db
+*.trace.db
+
+# Ignore Java/Maven build folders
+target/
+build/

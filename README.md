@@ -4,11 +4,21 @@
 
 ## Members
 
-1. Chell Hmue May - 6631503056
-2. Eaindray Su Pan - 6631503057
-3. Kay Khine Maw - 6631503060
-4. Kyu Kyu Thin - 6631503063
-5. Hsu Myat Thwe - 6631503120
+1. Chell Hmue May
+2. Eaindray Su Pan
+3. Kay Khine Maw
+4. Kyu Kyu Thin
+5. Hsu Myat Thwe
+
+## My Contribution (Eaindray Su Pan)
+
+- Built RESTful APIs with Spring Boot for all financial data operations
+- Designed relational schema for transactions, budgets, and savings goals
+- Integrated Supabase for cloud database and authentication
+- Implemented full CRUD for income, and expenses
+- Developed responsive React dashboard with charts and summaries
+
+**Skills & Technologies:** Spring Boot, REST API Design, Supabase, PostgreSQL, React, Data Visualization, Clean Architecture
 
 ## **Features**
 
@@ -49,28 +59,7 @@
 
 - https://finance-app-87242397968.us-central1.run.app
 
-## URL TO BACK END
 
-- https://finance-87242397968.us-central1.run.app/expense/monthly/{userId} (Listing Daily Expense)
-
-- https://finance-87242397968.us-central1.run.app/budgets/{userId} (Listing Budget)
-
-- https://finance-87242397968.us-central1.run.app/income/add/{userId} (Creating Income)
-
-- https://finance-87242397968.us-central1.run.app/saving/add/{userId} (Creating Saving Goal)
-
-- https://finance-87242397968.us-central1.run.app/expense/update/{userId} (Updating Expense)
-
-- https://finance-87242397968.us-central1.run.app/budgets/{userId}/{id} (Updating Budget)
-
-- https://finance-87242397968.us-central1.run.app/income/{userId}/{incomeId} (Deleting Income )
-
-- https://finance-87242397968.us-central1.run.app/saving/{userId}/{id} (Deleting Saving Goal)
-
-- https://finance-87242397968.us-central1.run.app/user/{userId} (Managing Related Entity - Deleting User and All related data)
-
-- https://finance-87242397968.us-central1.run.app/user/{userId}/financial-data
-- (Managing Related Entity - Downloading All data of User)
 
 ## **Technology Stack**
 
